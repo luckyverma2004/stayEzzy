@@ -4,6 +4,7 @@ function RoomCard({ name, price }) {
       <h3>{name}</h3>
       <p>Price: ₹{price}</p>
       <button>Book Now</button>
+      <button>submit</button>
     </div>
   );
 }
